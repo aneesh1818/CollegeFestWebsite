@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Fest</title>
+  <style>
+    /* Reset default browser styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f9fbfd;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2c3e50, #3498db);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    /* Schedule Table */
+    table {
+      margin: 0 auto;
+      border-collapse: collapse;
+      width: 80%;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    table th, table td {
+      padding: 15px;
+      text-align: center;
+    }
+
+    table th {
+      background: #34495e;
+      color: white;
+      font-size: 1.1rem;
+    }
+
+    table tr:nth-child(even) {
+      background: #f2f6fa;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 20px;
+    }
+
+    figure {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      width: 280px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    figure:hover {
+      transform: translateY(-8px);
+    }
+
+    figure img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    figcaption {
+      padding: 12px;
+      font-style: italic;
+      background: #f4f6f8;
+      color: #555;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+
+    footer span {
+      color: #f1c40f;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎉 Welcome to Our Annual College Fest 🎉</h1>
+    <p>Experience innovation, culture, and unforgettable memories!</p>
+  </header>
+
+  <section>
+    <h2>📅 Fest Schedule</h2>
+    <table>
+      <tr><th>Event</th><th>Date</th><th>Time</th></tr>
+      <tr><td>Coding Contest</td><td>10th March</td><td>10:00 AM</td></tr>
+      <tr><td>Cultural Night</td><td>11th March</td><td>6:00 PM</td></tr>
+      <tr><td>DJ Night</td><td>12th March</td><td>8:00 PM</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>📸 Fest Gallery</h2>
+    <div class="gallery">
+      <figure>
+        <img src=https://www.knapp.com/wp-content/uploads/coding-contest-1.jpg alt="Coding Contest">
+        <figcaption>Coding Contest Highlights</figcaption>
+      </figure>
+      <figure>
+        <img src="https://www.agakhanacademies.org/sites/academics/files/styles/large/public/Hyd20181120%20cultural%20night%202.jpg?itok=H9ZHSUKE" alt="Cultural Night">
+        <figcaption>Cultural Night Performances</figcaption>
+      </figure>
+      <figure>
+        <img src="https://res.cloudinary.com/dyiffrkzh/image/upload/c_fill,f_auto,fl_progressive.strip_profile,g_center,h_400,q_auto,w_700/v1702711219/bbj/cp5xzffjonpdoda8fuy6.jpg"alt="DJ Night">
+        <figcaption>DJ Night Celebration</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 <span>College Fest</span> | Designed with ❤️ by Fest Team</p>
+  </footer>
+</body>
+</html>
